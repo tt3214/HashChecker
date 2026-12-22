@@ -38,5 +38,8 @@ Real: `WiFiConnect.exe` 1.0.0 with its `SHA256.txt` (match), and a copy with one
 - `source/`: the app. `tests/`: dependency-free test runner. `docs/`: testing notes. `assets/`: icon and screenshots.
 - `shared/`: the window, theme and button code that every Windows Utility Hub tool compiles into its exe (an identical copy is in each tool's repository).
 
+## More free Windows tools
+Part of **Windows Utility Hub**: see the [full list of tools](https://github.com/tt3214/windows-utility-hub), each open source with checksummed releases.
+
 ## Licence
 [MIT](LICENSE).
