@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Hash Checker">
+  <rect width="256" height="256" rx="56" fill="#6D28D9"/>
+  <path d="M78 40h68l42 42v94a20 20 0 0 1-20 20H78a20 20 0 0 1-20-20V60a20 20 0 0 1 20-20z" fill="#FFFFFF"/>
+  <path d="M146 40v42h42" fill="#DDD6FE"/>
+  <g stroke="#6D28D9" stroke-width="10" stroke-linecap="round">
+    <path d="M96 104l-8 48M120 104l-8 48M80 118h48M76 138h48"/>
+  </g>
+  <circle cx="184" cy="184" r="40" fill="#22C55E" stroke="#6D28D9" stroke-width="8"/>
+  <path d="M166 185l12 12 23-25" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
